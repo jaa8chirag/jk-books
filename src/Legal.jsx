@@ -1,13 +1,12 @@
 // Legal page text. Values still in [square brackets] must be filled in before the site goes live.
 const EMAIL = 'operations@jkbooks.co.in'
-const ADDRESS = '2719, Chatta Pratap Singh, Kinari Bazar, Delhi – 110006'
 const EFFECTIVE = '12 December 2026'
 const ENTITY = 'J.K. Books'
-const DOMAIN = '[website domain]'
-const RETENTION = '[period, for example 24 months]'
+const DOMAIN = 'jkbooks.co.in'
+const RETENTION = '24 months'
 
 // "## " = heading, "• " = bullet, anything else = paragraph
-const terms = `These Terms govern your use of Company website (the "Website"), operated by ${ENTITY}, ${ADDRESS} ("we", "us", "our"). By using the Website, you agree to these Terms. If you do not agree, please do not use it.
+const terms = `These Terms govern your use of Company website (the "Website"), operated by ${ENTITY} ("we", "us", "our"). By using the Website, you agree to these Terms. If you do not agree, please do not use it.
 ## 1. Use of the Website
 You may browse the Website and use its content for personal, educational and non-commercial purposes. You agree not to:
 • use the Website for any unlawful or fraudulent purpose;
@@ -75,7 +74,7 @@ const cookiesIntro = `This policy explains how ${DOMAIN} uses cookies and simila
 ## 1. Cookies we use`
 
 const cookieRows = [
-  ['Strictly necessary', 'Page delivery, security, form protection against spam, remembering your cookie choice', 'Session or up to 12 months', 'Not asked; the Website needs them'],
+  ['Strictly necessary', 'Page delivery, security, form protection against spam', 'Session or up to 12 months', 'Not asked; the Website needs them'],
   ['Preferences', 'Remembering settings you choose', 'Up to 12 months', 'Asked'],
   ['Analytics', 'Understanding which pages are visited so we can improve them', 'Up to 24 months', 'Asked'],
   ['Marketing', 'Measuring or showing advertisements', 'Up to 12 months', 'Asked'],
@@ -85,7 +84,7 @@ const cookiesRest = `Preference, analytics and marketing cookies are set only if
 ## 2. Third-party cookies
 Services embedded in the Website, such as analytics, maps or videos, may set their own cookies. Their providers' privacy policies apply to them.
 ## 3. Your choices
-You can accept or reject optional cookies through the cookie banner, and change your choice later through the cookie settings link. You can also delete or block cookies in your browser. Blocking necessary cookies may stop parts of the Website from working.`
+You can delete or block cookies in your browser. Blocking necessary cookies may stop parts of the Website from working.`
 
 // highlights unfilled [placeholders]
 const mark = (text) =>
