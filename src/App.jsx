@@ -90,13 +90,11 @@ function Dropdown({ label, items, onSelect, active }) {
 
 const contacts = [
   { title: 'Visit', value: '2719, Chatta Pratap Singh, Kinari Bazar, Delhi – 110006', icon: 'pin' },
-  { title: 'Call', value: '9266334795', href: 'tel:9266334795', icon: 'phone' },
   { title: 'Email', value: 'operations@jkbooks.co.in', href: 'mailto:operations@jkbooks.co.in', icon: 'mail' },
 ]
 
 const contactIcons = {
   pin: <><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z" /><circle cx="12" cy="9.500" r="2.500" /></>,
-  phone: <path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />,
   mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></>,
 }
 
